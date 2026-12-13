@@ -9,13 +9,13 @@
   # Inputs
   # ------------------------------------------------------------------------------------------------
   inputs = {
-    # Following kiln's nixpkgs keeps the kiln package identical to its Cachix build.
+    # Following kiln's nixpkgs keeps the kiln package identical to its binary cache build.
     nixpkgs.follows = "kiln/nixpkgs";
 
     kiln.url = "github:hakulab/kiln/v1.1.0";
 
     devkit = {
-      url = "github:hakulab/devkit/v6";
+      url = "github:hakulab/devkit/v7";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

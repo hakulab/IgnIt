@@ -4,7 +4,6 @@ backref
 Bangumi
 Bilibili
 blockquotes
-Cachix
 calt
 dagre
 devkit

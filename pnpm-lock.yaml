@@ -191,8 +191,8 @@ importers:
   .:
     devDependencies:
       '@hakula139/eslint-config':
-        specifier: ^1.0.0
-        version: 1.0.1(eslint@10.16.0)(typescript@6.0.3)
+        specifier: ^2.0.0
+        version: 2.0.0(eslint@10.16.0)(typescript@6.0.3)
       '@tailwindcss/typography':
         specifier: ^0.5.20
         version: 0.5.20(tailwindcss@4.3.5)
@@ -259,8 +259,8 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@hakula139/eslint-config@1.0.1':
-    resolution: {integrity: sha512-FXQO1Z1xR+zMewJZxPjH8c/JMHs9FRr1PHgzETbE4lkLwNqvvzQr10zVUAMQlAdbaZsvybHxjJrNqg8WVv8+Ng==}
+  '@hakula139/eslint-config@2.0.0':
+    resolution: {integrity: sha512-0qOtC3Nwjl/4InqOA/fq0Wi+n5Ceqp/eTJm+LEASJ+V+PWsfWkV0SenrFqohO6qpMvpIiN6wJlNVO30lwcnFnQ==}
     peerDependencies:
       eslint: ^10.0.0
       typescript-eslint: ^8.56.0
@@ -751,7 +751,7 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@hakula139/eslint-config@1.0.1(eslint@10.16.0)(typescript@6.0.3)':
+  '@hakula139/eslint-config@2.0.0(eslint@10.16.0)(typescript@6.0.3)':
     dependencies:
       '@eslint/js': 10.0.1(eslint@10.16.0)
       eslint: 10.16.0

@@ -12,7 +12,7 @@
     }
   },
   "devDependencies": {
-    "@hakula139/eslint-config": "^1.0.0",
+    "@hakula139/eslint-config": "^2.0.0",
     "@tailwindcss/typography": "^0.5.20",
     "eslint": "^10.14.0",
     "globals": "^17.13.0",

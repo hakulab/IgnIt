@@ -15,7 +15,7 @@
     kiln.url = "github:hakulab/kiln/v1.1.0";
 
     devkit = {
-      url = "github:hakulab/devkit/v7";
+      url = "github:hakulab/devkit/v8";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

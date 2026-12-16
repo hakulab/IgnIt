@@ -15,10 +15,12 @@ concurrency:
 
 jobs:
   nix:
-    uses: hakulab/devkit/.github/workflows/nix.yml@v7
+    uses: hakulab/devkit/.github/workflows/nix.yml@v8
     permissions:
       contents: read
       id-token: write
+    with:
+      macos: never
 
   site:
     name: Site Check
@@ -33,7 +35,7 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Set up Nix
-        uses: hakulab/devkit/.github/actions/setup-nix@v7
+        uses: hakulab/devkit/.github/actions/setup-nix@v8
 
       - name: Build site
         run: nix develop -c pnpm build
@@ -49,4 +51,4 @@ jobs:
 
     steps:
       - name: Check results
-        uses: hakulab/devkit/.github/actions/ci-result@v7
+        uses: hakulab/devkit/.github/actions/ci-result@v8

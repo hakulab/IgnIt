@@ -19,8 +19,6 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    with:
-      macos: never
 
   site:
     name: Site Check

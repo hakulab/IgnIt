@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/hakulab/IgnIt/actions/workflows/ci.yml/badge.svg)](https://github.com/hakulab/IgnIt/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-![WakaTime coding time for IgnIt](https://wakatime.com/badge/user/f4a35a1f-0e29-4093-a647-e66aad164737/project/662307e9-d5bf-4e61-adc7-f900b9a95543.svg)
+![WakaTime coding time for IgnIt](https://wakapi.hakula.xyz/api/badge/Hakula/interval:any/project:IgnIt?label=wakatime)
 
 A theme for [kiln](https://github.com/hakulab/kiln) built with Tailwind CSS and MiniJinja, inspired by Hugo [LoveIt](https://github.com/dillonzq/LoveIt).
 
